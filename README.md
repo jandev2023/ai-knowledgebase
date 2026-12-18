@@ -1,24 +1,16 @@
----
-title: Applied AI Engineering Glossary
-version: 1.0
-purpose: Canonical terminology reference for AI agents, prompt systems, and engineering workflows.
-categories:
-  - Prompt & Context Engineering
-  - Model Architecture & Training
-  - Agents & Orchestration
-  - Evaluation & Observability (LLMOps)
-  - Safety, Alignment & Governance
----
-
-# Applied AI Engineering Glossary
-
-> **Agent Usage Instructions:** Use this document as the canonical vocabulary reference when interpreting, generating, or auditing AI engineering specifications, prompts, and system designs. Match terms strictly to their domain category and definition below.
+# AI Engineering Knowledge Base
 
 ## Overview: How LLM, Agent Harness and Tools Work Together
 
 ![Agent harness architecture: the user gives a goal to the agent harness; the harness runs the agentic loop, manages context and permissions, calls the LLM and executes tools.](images/agent-harness-architecture.svg)
 
-## 1. Prompt & Context Engineering
+## One Agent Loop Cycle
+
+![One agent loop cycle: build context, call the LLM; on a tool call, check permissions, run the tool and feed the result back into the context; on an answer, return the final answer to the user.](images/agent-loop-cycle.svg)
+
+## Applied AI Engineering Glossary
+
+### 1. Prompt & Context Engineering
 
 | Term | Definition |
 | :--- | :--- |
@@ -39,7 +31,7 @@ categories:
 | **Prompt template** | Build reusable prompt skeletons with dynamic placeholders for variable inputs. |
 | **Symptom-patching** | Add band-aid rules ("avoid saying X") instead of fixing root prompt flaws. |
 
-## 2. Model Architecture & Training
+### 2. Model Architecture & Training
 
 | Term | Definition |
 | :--- | :--- |
@@ -59,7 +51,7 @@ categories:
 | **Inference** | Run a trained model on new input to generate predictions or text responses. |
 | **Temperature** | Control output randomness: low values stay deterministic; high values add variety. |
 
-## 3. Agents & Orchestration
+### 3. Agents & Orchestration
 
 | Term | Definition |
 | :--- | :--- |
@@ -80,7 +72,7 @@ categories:
 | **Sandboxed execution** | Run AI-generated code or shell commands inside an isolated environment for safety. |
 | **Workflow vs. Agent** | Contrast fixed, developer-coded step sequences against dynamic, model-driven paths. |
 
-## 4. Evaluation & Observability (LLMOps)
+### 4. Evaluation & Observability (LLMOps)
 
 | Term | Definition |
 | :--- | :--- |
@@ -100,7 +92,7 @@ categories:
 | **Feedback loops** | Collect user ratings and edits to expand eval datasets and refine prompts. |
 | **Token economics (FinOps)** | Monitor and optimize input/output token costs across models and features. |
 
-## 5. Safety, Alignment & Governance
+### 5. Safety, Alignment & Governance
 
 | Term | Definition |
 | :--- | :--- |
@@ -119,3 +111,7 @@ categories:
 | **Watermarking (Provenance)** | Embed subtle signals or metadata to help identify AI-generated text, images, or audio. |
 | **Audit logging** | Record prompts, outputs, and tool actions to support compliance reviews and incident tracing. |
 | **AI governance** | Define organizational policies, risk assessments, and approval rules for safe AI deployment. |
+
+---
+
+For AI agents: see [AGENTS.md](AGENTS.md) for usage instructions and metadata.
