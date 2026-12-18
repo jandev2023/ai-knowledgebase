@@ -61,6 +61,7 @@ categories:
 | :--- | :--- |
 | **AI Agent** | Autonomous system that uses an LLM to plan, use tools, and iterate toward a goal. |
 | **Agentic loop (ReAct)** | Iterative cycle where the model reasons, takes an action, observes results, and repeats. |
+| **Agent harness** | Runtime software around the model that runs the agentic loop, supplies tools and context, enforces permissions, and executes actions. |
 | **Tool use (Function calling)** | Enable the model to invoke external APIs, databases, or code to fetch data or act. |
 | **MCP (Model Context Protocol)** | Standardized interface for plugging external data sources and tools into AI apps. |
 | **Orchestration** | Coordinate prompts, models, memory, and business logic across an end-to-end workflow. |
