@@ -14,6 +14,10 @@ categories:
 
 > **Agent Usage Instructions:** Use this document as the canonical vocabulary reference when interpreting, generating, or auditing AI engineering specifications, prompts, and system designs. Match terms strictly to their domain category and definition below.
 
+## Overview: How LLM, Agent Harness and Tools Work Together
+
+![Agent harness architecture: the user gives a goal to the agent harness; the harness runs the agentic loop, manages context and permissions, calls the LLM and executes tools.](images/agent-harness-architecture.svg)
+
 ## 1. Prompt & Context Engineering
 
 | Term | Definition |

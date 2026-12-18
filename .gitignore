@@ -3,3 +3,5 @@
 !.gitignore
 !README.md
 !LICENSE
+!images/
+!images/*.svg
